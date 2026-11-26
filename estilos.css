@@ -151,3 +151,15 @@ section[id] { scroll-margin-top: 64px; }
   .sub.left { text-align: center; margin-inline: auto; }
   .video-in > div { text-align: center; }
 }
+
+/* así se ve (ventana del programa) */
+.look { padding-bottom: 40px; }
+.window { max-width: 980px; margin: 0 auto; border-radius: 14px; overflow: hidden; box-shadow: 0 30px 70px rgba(11, 36, 29, .25); border: 1px solid #cfd8d3; background: #fff; }
+.window-bar { display: flex; align-items: center; gap: .45rem; padding: .55rem .9rem; background: #eef1ef; border-bottom: 1px solid #dde3df; font-size: .85rem; color: var(--ink-2); }
+.window-bar span { width: 12px; height: 12px; border-radius: 50%; background: #d4dbd7; }
+.window-bar span:nth-child(1) { background: #ff5f57; } .window-bar span:nth-child(2) { background: #febc2e; } .window-bar span:nth-child(3) { background: #28c840; }
+.window-bar b { margin-left: .6rem; font-weight: 600; }
+.look-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: 980px; margin: 1.6rem auto 0; text-align: center; }
+.look-points b { display: block; }
+.look-points span { color: var(--ink-2); font-size: .93rem; }
+@media (max-width: 900px) { .look-points { grid-template-columns: 1fr; } }

@@ -163,3 +163,5 @@ section[id] { scroll-margin-top: 64px; }
 .look-points b { display: block; }
 .look-points span { color: var(--ink-2); font-size: .93rem; }
 @media (max-width: 900px) { .look-points { grid-template-columns: 1fr; } }
+
+.price s.old { font-size: 1.2rem; font-weight: 600; color: var(--ink-2); margin-right: .3rem; }
